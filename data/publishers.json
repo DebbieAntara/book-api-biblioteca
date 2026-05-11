@@ -1,0 +1,32 @@
+[
+  {
+    "id": "publisher-001",
+    "name": "Editorial Sudamericana",
+    "country": "Argentina"
+  },
+  {
+    "id": "publisher-002",
+    "name": "Gallimard",
+    "country": "Francia"
+  },
+  {
+    "id": "publisher-003",
+    "name": "George Allen & Unwin",
+    "country": "Reino Unido"
+  },
+  {
+    "id": "publisher-004",
+    "name": "Francisco de Robles",
+    "country": "España"
+  },
+  {
+    "id": "publisher-005",
+    "name": "Secker & Warburg",
+    "country": "Reino Unido"
+  },
+  {
+    "id": "c1e2460b-3206-4a4f-a9c1-2519f84eb316",
+    "name": "Alfaguara",
+    "country": "España"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "book-001",
+    "title": "Cien años de soledad",
+    "authorId": "author-001",
+    "publisherId": "publisher-001",
+    "year": 1967,
+    "genre": "novela",
+    "available": true
+  },
+  {
+    "id": "book-002",
+    "title": "El principito",
+    "authorId": "author-002",
+    "publisherId": "publisher-002",
+    "year": 1943,
+    "genre": "novela",
+    "available": true
+  },
+  {
+    "id": "book-003",
+    "title": "El Señor de los Anillos",
+    "authorId": "author-003",
+    "publisherId": "publisher-003",
+    "year": 1954,
+    "genre": "fantasía",
+    "available": true
+  },
+  {
+    "id": "book-004",
+    "title": "Don Quijote de la Mancha",
+    "authorId": "author-004",
+    "publisherId": "publisher-004",
+    "year": 1605,
+    "genre": "novela",
+    "available": true
+  },
+  {
+    "id": "book-005",
+    "title": "1984",
+    "authorId": "author-005",
+    "publisherId": "publisher-005",
+    "year": 1949,
+    "genre": "ciencia ficción",
+    "available": true
+  },
+  {
+    "id": "0dd7701c-3078-466e-9a35-377b16abc14b",
+    "title": "Crónica de una muerte anunciada",
+    "authorId": "author-001",
+    "publisherId": "publisher-001",
+    "year": 1982,
+    "genre": "novela corta",
+    "available": true
+  }
+]

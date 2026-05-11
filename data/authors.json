@@ -1,0 +1,32 @@
+[
+  {
+    "id": "author-001",
+    "name": "Gabriel García Márquez",
+    "nationality": "Colombiana"
+  },
+  {
+    "id": "author-002",
+    "name": "Antoine de Saint-Exupéry",
+    "nationality": "Francesa"
+  },
+  {
+    "id": "author-003",
+    "name": "J. R. R. Tolkien",
+    "nationality": "Británica"
+  },
+  {
+    "id": "author-004",
+    "name": "Miguel de Cervantes Saavedra",
+    "nationality": "Española"
+  },
+  {
+    "id": "author-005",
+    "name": "George Orwell",
+    "nationality": "Británica"
+  },
+  {
+    "id": "00bc8ff0-a906-4538-8ad0-c81670892f1f",
+    "name": "Isabel Allende",
+    "nationality": "Chilena"
+  }
+]
